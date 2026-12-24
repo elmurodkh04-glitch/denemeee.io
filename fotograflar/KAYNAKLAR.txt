@@ -1,0 +1,4 @@
+china.jpg: Daniel Büchele, https://www.flickr.com/photos/danielbuechele/6061409035/
+flower.jpg: https://www.flickr.com/photos/vultilion/6056698931/ (Flickr: vultilion)
+Her iki fotoğraf: CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+Kaynak: scikit-learn örnek görsel arşivi. Fotoğraflar eğitim amaçlı örnektir, Deniz’in çektiği iddia edilmez.
